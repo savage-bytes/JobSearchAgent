@@ -1,0 +1,24 @@
+{
+    "Skills": [
+        "Write the skills you have here"
+    ],
+    "experience": [
+        {
+            "company": "Comapny Name",
+            "position": "Software Engineer and ai agent devloper",
+            "duration": "Septer 2025 - Present",
+            "responsibilities": [
+                "Developed What ?."
+            ]
+        }
+    ],
+    "roles_I_want" : [
+        "Software Engineer",
+        "AI Developer",
+        "Full Stack Developer"
+    ],
+    "Preferred_Location": [
+        "Remote",
+        "India"
+    ]
+}
